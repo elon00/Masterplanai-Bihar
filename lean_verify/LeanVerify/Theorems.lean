@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms masterplanai_bihar_reentrancy_blocked
+#print axioms masterplanai_bihar_underpaid_rejected
+#print axioms masterplanai_bihar_zero_owner_rejected
+#print axioms masterplanai_bihar_mint_preserves_cap
+#print axioms masterplanai_bihar_mint_conserves_supply_diff
+end LeanVerify
